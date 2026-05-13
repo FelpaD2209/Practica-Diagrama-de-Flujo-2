@@ -1,0 +1,40 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="UnDks11exdwgNTCu3Ejn">
+    <mxGraphModel dx="1414" dy="743" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="SRYhZbY_G0QzDx6VMdVc-6" edge="1" parent="1" source="SRYhZbY_G0QzDx6VMdVc-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="SRYhZbY_G0QzDx6VMdVc-5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SRYhZbY_G0QzDx6VMdVc-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="Inicio" vertex="1">
+          <mxGeometry height="134" width="134" x="347" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="SRYhZbY_G0QzDx6VMdVc-8" edge="1" parent="1" source="SRYhZbY_G0QzDx6VMdVc-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="SRYhZbY_G0QzDx6VMdVc-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SRYhZbY_G0QzDx6VMdVc-5" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="Mostrar mensaje: &quot;Por favor, ingrese el área del círculo: &quot;&amp;nbsp;" vertex="1">
+          <mxGeometry height="121" width="348" x="240" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="SRYhZbY_G0QzDx6VMdVc-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Definir y asignar a la variable area el resultado de&amp;nbsp;π * radio^2" vertex="1">
+          <mxGeometry height="138.5" width="254" x="287" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="SRYhZbY_G0QzDx6VMdVc-12" edge="1" parent="1" source="SRYhZbY_G0QzDx6VMdVc-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="SRYhZbY_G0QzDx6VMdVc-11" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SRYhZbY_G0QzDx6VMdVc-9" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="Mostrar mensaje: &quot;El área del círculo con radio&quot;, radio, &quot;es:&quot;, area" vertex="1">
+          <mxGeometry height="110" width="349" x="239" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="SRYhZbY_G0QzDx6VMdVc-10" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="414" y="628.5" as="sourcePoint" />
+            <mxPoint x="414" y="728.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SRYhZbY_G0QzDx6VMdVc-11" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Fin" vertex="1">
+          <mxGeometry height="120" width="135.5" x="344.5" y="920" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
